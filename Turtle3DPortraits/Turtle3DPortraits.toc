@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: Turtle 3D Portraits
+## Notes: Full-body 3D player / target / party portraits for Turtle WoW.
+## Author: Cael+Ryan
+## Version: 1.0
+
+Turtle3DPortraits.lua
